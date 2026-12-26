@@ -1,0 +1,16 @@
+case,method,sounds,error_middle_hz,error_p90_hz,error_largest_hz,error_middle_percent,error_largest_percent,sounds_more_than_2_hz_off,windows_more_than_2_hz_off_percent
+like our recordings,strongest line,100,0.024,0.06,0.12,0.010,0.05,0,0.0
+like our recordings,harmonic sum,100,0.066,0.11,0.27,0.027,0.11,0,0.0
+like our recordings,one spectrum,100,0.025,0.13,0.35,0.010,0.14,0,
+noise 10 dB louder,strongest line,100,0.056,0.12,0.26,0.023,0.10,0,0.0
+noise 10 dB louder,harmonic sum,100,0.089,0.23,0.42,0.036,0.17,0,0.4
+noise 10 dB louder,one spectrum,100,0.035,0.18,0.28,0.014,0.11,0,
+noise 20 dB louder,strongest line,100,0.475,3.52,13.55,0.191,5.28,14,64.2
+noise 20 dB louder,harmonic sum,100,0.180,0.57,4.62,0.072,1.86,1,26.0
+noise 20 dB louder,one spectrum,100,0.034,0.18,0.55,0.014,0.22,0,
+"hum 20 dB weaker, overtones as before",strongest line,100,0.495,1.93,14.81,0.200,5.99,10,64.5
+"hum 20 dB weaker, overtones as before",harmonic sum,100,0.053,0.13,0.34,0.022,0.14,0,0.0
+"hum 20 dB weaker, overtones as before",one spectrum,100,0.043,0.20,11.94,0.017,4.63,1,
+foreign tone 10 Hz above the hum and twice as loud,strongest line,100,10.683,11.03,11.35,4.277,4.61,100,100.0
+foreign tone 10 Hz above the hum and twice as loud,harmonic sum,100,0.076,0.13,0.19,0.031,0.08,0,0.0
+foreign tone 10 Hz above the hum and twice as loud,one spectrum,100,10.561,10.81,10.97,4.208,4.54,100,

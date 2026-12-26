@@ -1,0 +1,13 @@
+track,cells,where,pitch_hz
+A,D,"motor alone, 6 to 12 s after the start of the recording",246.3
+B,D,"motor alone, 6 to 12 s after the start of the recording",255.3
+A,E,"motor alone, 6 to 12 s after the start of the recording",255.2
+B,E,"motor alone, 6 to 12 s after the start of the recording",262.8
+A,D,"launch clip, before launches of C1",248.6
+A,D,"launch clip, before launches of C2",248.5
+B,D,"launch clip, before launches of C1",248.7
+B,D,"launch clip, before launches of C2",248.9
+A,E,"launch clip, before launches of C1",260.6
+A,E,"launch clip, before launches of C2",260.2
+B,E,"launch clip, before launches of C1",265.0
+B,E,"launch clip, before launches of C2",264.0

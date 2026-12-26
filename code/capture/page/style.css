@@ -1,0 +1,426 @@
+/* Three layouts: phone upright (camera large, model small on top of it), nearly square (side by side), and
+   landscape (camera and model on the left, instructions and buttons on the right). */
+
+:root {
+  --ink: #0d1828;
+  --panel: #16253b;
+  --edge: #2f486b;
+  --text: #ecf3fb;
+  --dim: #a3b7d0;
+  --blue: #58b4f0;
+  --orange: #ff7336;
+  --lime: #b3e026;
+  --aspect: 0.75; /* width / height of the camera picture, set by app.js */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+html,
+body {
+  height: 100%;
+  background: var(--ink);
+  color: var(--text);
+  font:
+    16px/1.35 ui-rounded,
+    -apple-system,
+    system-ui,
+    sans-serif;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+[hidden] {
+  display: none !important;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 12px;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 2px;
+}
+
+#app {
+  height: 100dvh;
+  display: grid;
+  gap: 10px;
+  padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
+    max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  grid-template: auto minmax(0, 1fr) auto auto / minmax(0, 1fr);
+  grid-template-areas: "top" "stage" "message" "controls";
+}
+
+/* ---------- top line: which item, voice on or off ---------- */
+
+.top {
+  grid-area: top;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.items {
+  display: flex;
+  overflow-x: auto;
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 3px;
+}
+.items:empty {
+  visibility: hidden;
+}
+.items button {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 11px;
+  color: var(--dim);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.items button[aria-pressed="true"] {
+  background: var(--text);
+  color: var(--ink);
+}
+.toggle {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 14px;
+  color: var(--dim);
+  font-weight: 600;
+}
+.toggle::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 8px;
+  background: var(--edge);
+}
+.toggle[aria-pressed="true"] {
+  color: var(--text);
+}
+.toggle[aria-pressed="true"]::before {
+  background: var(--lime);
+}
+
+/* ---------- camera and model ---------- */
+
+.stage {
+  grid-area: stage;
+  position: relative;
+  min-height: 0;
+  display: grid;
+  place-items: start center;
+}
+.pane {
+  overflow: hidden;
+  background: #060d17;
+  border-radius: 16px;
+}
+.pane canvas,
+video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.camera {
+  position: relative;
+  aspect-ratio: var(--aspect);
+  height: min(100%, calc((100vw - 24px) / var(--aspect)));
+  transition: box-shadow 0.2s;
+}
+.camera.ok {
+  box-shadow: 0 0 0 4px var(--lime);
+}
+.model {
+  position: absolute;
+  padding: 0;
+  aspect-ratio: var(--aspect);
+  left: 0;
+  bottom: 0;
+  height: 46%;
+  box-shadow: 0 0 0 3px var(--ink);
+  background: #22344f;
+}
+.model span {
+  position: absolute;
+  left: 10px;
+  top: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+#outline {
+  opacity: 0;
+}
+
+/* tapped on the model: model large, camera small */
+.swapped .camera {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 34%;
+  z-index: 2;
+  box-shadow: 0 0 0 3px var(--ink);
+}
+.swapped .camera.ok {
+  box-shadow: 0 0 0 4px var(--lime);
+}
+.swapped .model {
+  position: relative;
+  left: auto;
+  height: min(100%, calc((100vw - 24px) / var(--aspect)));
+}
+
+/* camera off: only the model, turning slowly */
+.idle .camera {
+  display: none;
+}
+.idle .model {
+  position: relative;
+  aspect-ratio: auto;
+  width: 100%;
+  height: 100%;
+  left: auto;
+  background: #22344f;
+}
+
+.flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.flash.on {
+  animation: flash 0.22s ease-out;
+}
+@keyframes flash {
+  from {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 0;
+  }
+}
+.offline {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 8px;
+  background: var(--orange);
+  color: #1b0a02;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 12px;
+  z-index: 3;
+}
+
+/* ---------- instruction and progress ---------- */
+
+.message {
+  grid-area: message;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 4px 12px;
+  align-items: center;
+  min-height: 86px;
+}
+.message.plain {
+  grid-template-columns: minmax(0, 1fr);
+}
+.message.plain svg {
+  display: none;
+}
+#sign {
+  width: 52px;
+  height: 52px;
+  color: var(--orange);
+}
+#sign.ok {
+  color: var(--lime);
+}
+#headline {
+  font-size: 22px;
+  line-height: 1.18;
+  font-weight: 700;
+  text-wrap: balance;
+}
+#detail {
+  color: var(--dim);
+  margin-top: 3px;
+  text-wrap: pretty;
+}
+.progress {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--dim);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.progress div {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.progress i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--blue);
+  transition: width 0.4s ease-out;
+}
+
+/* ---------- buttons ---------- */
+
+.controls {
+  grid-area: controls;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.controls button {
+  min-height: 50px;
+  padding: 0 8px;
+  color: var(--dim);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.15;
+}
+.controls button:disabled {
+  opacity: 0.4;
+}
+.controls #shoot {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 5px solid var(--text);
+  background: radial-gradient(circle closest-side, var(--text) 86%, transparent 88%);
+  transition: transform 0.1s;
+}
+#shoot:active {
+  transform: scale(0.93);
+}
+.start {
+  grid-area: controls;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+}
+.main {
+  background: var(--orange);
+  color: #1b0a02;
+  font-weight: 700;
+  font-size: 18px;
+  min-height: 54px;
+  padding: 0 34px;
+  border-radius: 27px;
+}
+.link {
+  color: var(--blue);
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 12px;
+}
+
+/* ---------- other shapes of the screen ---------- */
+
+@media (min-aspect-ratio: 4/5) {
+  .stage:not(.idle) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .stage:not(.idle) .camera,
+  .stage:not(.idle) .model {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: auto;
+    height: min(100%, calc((50vw - 17px) / var(--aspect)));
+    box-shadow: none;
+  }
+  .stage:not(.idle) .camera.ok {
+    box-shadow: 0 0 0 4px var(--lime);
+  }
+  .swapped .camera {
+    order: 2;
+  }
+  .controls {
+    justify-content: center;
+    grid-template-columns: minmax(0, 220px) auto minmax(0, 220px);
+  }
+}
+@media (min-aspect-ratio: 5/4) {
+  #app {
+    grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr) clamp(230px, 30vw, 330px);
+    grid-template-areas: "stage top" "stage message" "stage controls";
+  }
+  .top {
+    flex-wrap: wrap;
+  }
+  .message {
+    align-content: start;
+  }
+  .controls {
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .stage:not(.idle) {
+    align-items: center;
+  }
+  .stage:not(.idle) .camera,
+  .stage:not(.idle) .model {
+    height: min(100%, calc((100vw - clamp(230px, 30vw, 330px) - 44px) / 2 / var(--aspect)));
+  }
+}
+@media (min-aspect-ratio: 5/4) and (max-height: 480px) {
+  #headline {
+    font-size: 18px;
+  }
+  .message {
+    grid-template-columns: 38px minmax(0, 1fr);
+  }
+  #sign {
+    width: 38px;
+    height: 38px;
+  }
+  .controls #shoot {
+    width: 60px;
+    height: 60px;
+  }
+  .items button {
+    padding: 0 11px;
+  }
+}
+@media (max-width: 370px) {
+  .items button {
+    padding: 0 11px;
+  }
+  #headline {
+    font-size: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

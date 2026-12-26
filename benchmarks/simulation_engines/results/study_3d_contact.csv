@@ -1,0 +1,17 @@
+case,letters_600_to_1200_mm_s,limit_mm_s,wrong_letters,always_past_from_mm_s
+"no strip, rebound 0.35, heading 0",.................+++++++ssssss+++++++++++++++++++++++++++++++,765,6,895
+"no strip, rebound 0.35, heading 1",................s+ssss+ssssssss+ss+++++++++++++++++++++++++++,935,3,935
+"no strip, rebound 0.45, heading 0",.................ssss++++.sssss++++++++++++++++++++++++++++++,905,4,905
+"no strip, rebound 0.45, heading 1",................sss+ssssssssssssss+s+++++++++++++++++++++++++,945,2,955
+"no strip, body friction 0.25, heading 0",.................+++++++.ssss++++++++++++++++++++++++++++++++,765,5,885
+"no strip, body friction 0.25, heading 1",................++++ssssssssss+++++++++++++++++++++++++++++++,895,4,895
+"no strip, body friction 0.45, heading 0",.................sssssss++.ssss++++++++++++++++++++++++++++++,905,2,905
+"no strip, body friction 0.45, heading 1",................sssssssssssssssss+s++++++++++++++++++++++++++,935,1,945
+"strip 12, rebound 0.35, heading 0",ssssssssss++ssssss+++++++++++++++++++++++++++++++++++++++++++,775,2,775
+"strip 12, rebound 0.35, heading 1",sssssssssssssssssss++++++++++++++++++++++++++++++++++++++++++,785,0,785
+"strip 12, rebound 0.45, heading 0",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, rebound 0.45, heading 1",sss.ssssssssssssssssssss+++++++++++++++++++++++++++++++++++++,835,0,835
+"strip 12, body friction 0.25, heading 0",sss++++++++s.ssss++++++++++++++++++++++++++++++++++++++++++++,625,6,765
+"strip 12, body friction 0.25, heading 1",sssssss+s+ssssssssssss+++++++++++++++++++++++++++++++++++++++,815,2,815
+"strip 12, body friction 0.45, heading 0",..ssssssssssssssssss+++++++++++++++++++++++++++++++++++++++++,795,0,795
+"strip 12, body friction 0.45, heading 1",s.sssssss.ssssssssssssss+++++++++++++++++++++++++++++++++++++,835,0,835

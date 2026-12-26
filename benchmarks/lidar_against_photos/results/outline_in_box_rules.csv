@@ -1,0 +1,10 @@
+points_that_count,share_of_points_percent,model,average_median_mm,average_mean_mm
+any model closer than 15 mm,75,LiDAR close-up,6.39,9.98
+any model closer than 15 mm,75,photo mesh,1.99,6.83
+any model closer than 15 mm,75,clean model,1.05,4.89
+photo mesh or clean model closer than 15 mm,70,LiDAR close-up,6.17,10.09
+photo mesh or clean model closer than 15 mm,70,photo mesh,1.64,4.77
+photo mesh or clean model closer than 15 mm,70,clean model,0.87,2.89
+photo mesh or clean model closer than 3 mm,55,LiDAR close-up,5.39,9.51
+photo mesh or clean model closer than 3 mm,55,photo mesh,0.67,2.46
+photo mesh or clean model closer than 3 mm,55,clean model,0.37,0.91

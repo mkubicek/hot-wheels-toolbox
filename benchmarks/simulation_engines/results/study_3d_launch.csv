@@ -1,0 +1,49 @@
+case,letters_600_to_1200_mm_s,limit_mm_s,wrong_letters,always_past_from_mm_s
+"no strip, +2 mm off centre",.................+++++++ssssss+++++++++++++++++++++++++++++++,765,6,895
+"no strip, +2.98 mm off centre",.................+++++++ssssss+++++++++++++++++++++++++++++++,765,6,895
+"no strip, +4 mm off centre, upper road shifted by 1 mm",.............................................................,1205,0,1205
+"no strip, heading +0.5 degrees",................+++++++ssssssssss++++++++++++++++++++++++++++,925,7,925
+"no strip, heading +1 degrees",................sss++s+sssssssss++ss+++++++++++++++++++++++++,935,5,955
+"no strip, heading +1.5 degrees",................sss+ssssssssssssss+++++++++++++++++++++++++++,935,1,935
+"no strip, heading +2 degrees",.............................................................,1205,0,1205
+"no strip, heading +4 degrees",..........................................sssss+++.........++,1185,3,1185
+"no strip, sideways +50 mm/s",.................+s++++++.sssssss++++++++++++++++++++++++++++,925,7,925
+"no strip, front axle steers +1 degrees",................ss+++++sss.sssss+++++++++++++++++++++++++++++,915,5,915
+"no strip, front axle steers +2 degrees",................sss+ss+sssssssssss+++++++++++++++++++++++++++,935,2,935
+"no strip, front wheel at +1 sits 0.5 mm too high",.................+ssss+ss.ssssss+++++++++++++++++++++++++++++,915,2,915
+"no strip, -2 mm off centre",.................+++++++ssssss+++++++++++++++++++++++++++++++,765,6,895
+"no strip, -2.98 mm off centre",.................+++++++ssssss+++++++++++++++++++++++++++++++,765,6,895
+"no strip, -4 mm off centre, upper road shifted by 1 mm",.......................................s.s+++++++++++++++++++,1015,0,1015
+"no strip, heading -0.5 degrees",................+++++++ssssssssss+s++++++++++++++++++++++++++,935,8,945
+"no strip, heading -1 degrees",................s+ssssssssssssssss+++++++++++++++++++++++++++,935,1,935
+"no strip, heading -1.5 degrees",................sssssssssss+sssssss++++++++++++++++++++++++++,945,1,945
+"no strip, heading -2 degrees",.......................................sss+++++++++++++++++++,1015,0,1015
+"no strip, heading -4 degrees",.......................s.sssssssss.ssssssssssssssssssssssssss,1205,0,1205
+"no strip, sideways -50 mm/s",.................+s++++++.ssssss+++++++++++++++++++++++++++++,915,7,915
+"no strip, front axle steers -1 degrees",................s++++sssssssssss+++++++++++++++++++++++++++++,915,4,915
+"no strip, front axle steers -2 degrees",................ssssssssss++sssssss++++++++++++++++++++++++++,945,2,945
+"no strip, front wheel at -1 sits 0.5 mm too high",.................+ssss+ss.ssss+++++++++++++++++++++++++++++++,895,2,895
+"strip 12, +2 mm off centre",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, +2.98 mm off centre",ssssssssssssssssss++s++++++++++++++++++++++++++++++++++++++++,775,1,805
+"strip 12, +4 mm off centre, upper road shifted by 1 mm",.............................................................,1205,0,1205
+"strip 12, heading +0.5 degrees",ssssssssssssssssssss+++++++++++++++++++++++++++++++++++++++++,795,0,795
+"strip 12, heading +1 degrees",ssssssssssssssssssssss+++++++++++++++++++++++++++++++++++++++,815,0,815
+"strip 12, heading +1.5 degrees",sssssssss.....ssssssssss+++++++++++++++++++++++++++++++++++++,835,0,835
+"strip 12, heading +2 degrees",.......s.....................................................,1205,0,1205
+"strip 12, heading +4 degrees",sssss..........................ss.s.s....s++++++++...........,1205,8,1205
+"strip 12, sideways +50 mm/s",sssssssssss+s.sssss++++++++++++++++++++++++++++++++++++++++++,785,1,785
+"strip 12, front axle steers +1 degrees",ssssssssss+sssssssss+++++++++++++++++++++++++++++++++++++++++,795,1,795
+"strip 12, front axle steers +2 degrees",sssssss.ss...ss.ssssssss+++++++++++++++++++++++++++++++++++++,835,0,835
+"strip 12, front wheel at +1 sits 0.5 mm too high",ssssssssssssssssssss+++++++++++++++++++++++++++++++++++++++++,795,0,795
+"strip 12, -2 mm off centre",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, -2.98 mm off centre",sssssssssssss.ssss++s++++++++++++++++++++++++++++++++++++++++,775,1,805
+"strip 12, -4 mm off centre, upper road shifted by 1 mm",.......................................s.++++++++++++++++++++,1005,0,1005
+"strip 12, heading -0.5 degrees",.sssssssssssssssssss+++++++++++++++++++++++++++++++++++++++++,795,0,795
+"strip 12, heading -1 degrees",ssssssssssssssssssssss+++++++++++++++++++++++++++++++++++++++,815,0,815
+"strip 12, heading -1.5 degrees",sssssssss.sssssssssssssss++++++++++++++++++++++++++++++++++++,845,0,845
+"strip 12, heading -2 degrees",ssssss.s................................ss+++++++++++++++++++,1015,0,1015
+"strip 12, heading -4 degrees",sssss..................ss..ssssssssssssssssssssssssssss++s++s,1145,2,1205
+"strip 12, sideways -50 mm/s",sssssssssss+s.sssss++++++++++++++++++++++++++++++++++++++++++,785,1,785
+"strip 12, front axle steers -1 degrees",ssssssssss+sssssssss+++++++++++++++++++++++++++++++++++++++++,795,1,795
+"strip 12, front axle steers -2 degrees",sssssss.ss.ssss.sssssssss++++++++++++++++++++++++++++++++++++,845,0,845
+"strip 12, front wheel at -1 sits 0.5 mm too high",sssssssssssssssssss++++++++++++++++++++++++++++++++++++++++++,785,0,785

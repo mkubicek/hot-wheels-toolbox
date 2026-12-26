@@ -1,0 +1,8 @@
+case,letters_600_to_1200_mm_s,limit_mm_s,wrong_letters,always_past_from_mm_s
+"strip 12, 26 mm wide",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, 30 mm wide",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, 36 mm wide",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, mounted +2 mm off centre",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, turned by +3 degrees",ssssssssss++ssssssss+++++++++++++++++++++++++++++++++++++++++,795,2,795
+"strip 12, mounted -2 mm off centre",sssssssssss+s.ssss+++++++++++++++++++++++++++++++++++++++++++,775,1,775
+"strip 12, turned by -3 degrees",ssssssssss++ssssssss+++++++++++++++++++++++++++++++++++++++++,795,2,795

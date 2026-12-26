@@ -1,0 +1,28 @@
+photo,track,model,outline_to_model_median_mm,outline_to_model_p75_mm,outline_to_model_within_2_mm_percent,model_to_outline_median_mm,model_to_outline_p75_mm,model_to_outline_within_2_mm_percent
+test_photo_1,A,photo mesh,0.42,1.39,81,1.24,5.63,61
+test_photo_1,A,whole-toy scan,1.19,4.00,60,3.11,13.40,41
+test_photo_1,A,clean model,0.14,0.63,98,0.72,1.41,86
+test_photo_2,A,photo mesh,0.55,2.01,75,1.57,12.69,56
+test_photo_2,A,whole-toy scan,0.84,3.23,66,2.21,11.06,48
+test_photo_2,A,clean model,0.20,0.73,99,0.86,1.61,82
+test_photo_3,A,photo mesh,0.44,1.33,82,1.12,4.23,65
+test_photo_3,A,whole-toy scan,1.55,3.26,58,3.10,10.52,36
+test_photo_3,A,clean model,0.22,0.77,97,0.73,1.62,81
+test_photo_4,A,photo mesh,0.46,1.45,80,0.96,3.07,69
+test_photo_4,A,whole-toy scan,1.06,3.39,64,2.73,far off,45
+test_photo_4,A,clean model,0.20,0.63,95,0.58,1.40,82
+test_photo_5,B,photo mesh,0.75,1.99,75,1.68,9.16,55
+test_photo_5,B,whole-toy scan,2.74,12.66,44,4.66,far off,33
+test_photo_5,B,clean model,0.28,0.71,97,0.83,1.47,84
+test_photo_6,B,photo mesh,0.82,2.60,70,2.01,12.42,50
+test_photo_6,B,whole-toy scan,1.29,6.49,57,2.53,15.51,45
+test_photo_6,B,clean model,0.19,0.67,97,0.80,1.59,81
+test_photo_7,B,photo mesh,0.62,2.07,74,1.83,14.44,52
+test_photo_7,B,whole-toy scan,2.20,7.77,48,3.66,far off,34
+test_photo_7,B,clean model,0.35,0.87,97,0.98,2.07,74
+test_photo_8,B,photo mesh,0.62,1.54,80,1.31,4.12,63
+test_photo_8,B,whole-toy scan,2.15,6.25,48,3.40,13.41,36
+test_photo_8,B,clean model,0.29,0.82,95,0.80,1.79,77
+all photos,both,photo mesh,0.56,1.78,77,1.42,6.89,59
+all photos,both,whole-toy scan,1.52,4.93,56,3.15,15.65,40
+all photos,both,clean model,0.23,0.73,97,0.78,1.61,81

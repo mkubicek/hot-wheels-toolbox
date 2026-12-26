@@ -1,0 +1,5 @@
+track,cells,strongest_line_hz,harmonic_sum_hz,one_spectrum_hz
+A,D,246.19,246.25,246.31
+B,D,255.25,255.25,255.31
+A,E,255.25,255.25,255.25
+B,E,262.76,262.75,262.79

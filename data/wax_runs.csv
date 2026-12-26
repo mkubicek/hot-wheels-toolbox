@@ -1,0 +1,35 @@
+part,run,seconds_in_clip,time_54_cm_of_bend_ms,wall_friction,speed_green_ramp_m_s,speed_before_bend_percent,result
+before,1,30.3,309.8,0.243,1.174,105,full lap
+before,2,44.8,313.9,0.247,1.192,98,full lap
+before,3,59.1,315.2,0.248,1.157,97,full lap
+before,4,73.5,311.8,0.248,1.195,103,full lap
+before,5,87.9,312.4,0.252,1.163,105,full lap
+before,6,102.4,320.9,0.252,1.133,98,full lap
+before,7,116.9,306.3,0.240,1.194,106,full lap
+before,8,131.5,331.1,0.248,1.104,95,full lap
+before,9,146.9,326.2,0.253,1.100,100,full lap
+before,10,162.3,322.1,0.249,1.101,97,full lap
+before,11,176.7,326.3,0.252,1.091,96,"came back, motor already off"
+after,1,504.1,342.5,0.299,0.957,102,"crossed the third jump, stopped in the lower bend"
+after,2,528.0,331.9,0.271,1.042,102,full lap
+after,3,543.5,336.9,0.268,1.033,99,full lap
+after,4,560.0,361.5,0.250,1.004,90,"stopped just before the motor, pushed on by hand"
+after,5,588.1,306.7,0.237,1.194,101,full lap
+after,6,603.5,316.6,0.249,1.138,97,full lap
+after,7,618.2,326.9,0.244,1.089,106,full lap
+after,8,633.8,307.3,0.244,1.195,97,full lap
+after,9,648.7,320.6,0.236,1.116,97,full lap
+after,10,663.7,313.8,0.241,1.151,101,full lap
+after,11,679.0,313.1,0.243,1.174,96,full lap
+after,12,694.3,315.5,0.244,1.160,98,full lap
+after,13,709.4,318.1,0.234,1.126,98,full lap
+after,14,724.3,320.4,0.228,1.119,91,full lap
+after,15,739.4,303.1,0.229,1.222,99,full lap
+after,16,753.9,309.2,0.243,1.211,102,full lap
+after,17,767.8,307.3,0.229,1.207,100,full lap
+after,18,782.5,306.8,0.231,1.217,96,full lap
+after,19,797.0,296.8,0.233,1.256,99,full lap
+after,20,811.5,298.8,0.231,1.260,99,full lap
+after,21,825.7,304.4,0.238,1.238,97,full lap
+after,22,840.3,312.5,0.228,1.174,94,full lap
+after,23,854.7,,,,,not counted: car tipped onto its side in the bend; motor off when it came back

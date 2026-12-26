@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d1828" />
+    <title>Photo capture</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <div class="top">
+        <div class="items" role="group" aria-label="Which one" id="items"></div>
+        <button class="toggle" id="voice" aria-pressed="false">Voice</button>
+      </div>
+
+      <div class="stage idle" id="stage">
+        <div class="pane camera" id="camera">
+          <video id="video" playsinline muted autoplay></video>
+          <canvas id="outline"></canvas>
+          <div class="flash" id="flash"></div>
+        </div>
+        <button class="pane model" id="model" aria-label="Swap the camera and the model">
+          <canvas id="solid"></canvas>
+          <span id="caption"></span>
+        </button>
+        <div class="offline" id="offline" role="alert" hidden>
+          Can't reach the computer. Keep this page open: photos wait here and send themselves.
+        </div>
+      </div>
+
+      <div class="message plain" id="message" aria-live="polite">
+        <svg id="sign" viewBox="-26 -26 52 52" aria-hidden="true">
+          <path
+            id="sign-path"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <div>
+          <div id="headline">Loading the model</div>
+          <div id="detail"></div>
+        </div>
+        <div class="progress">
+          <div><i id="progress"></i></div>
+          <span id="count"></span>
+        </div>
+      </div>
+
+      <div class="start" id="start-buttons">
+        <button class="main" id="start" disabled>Start</button>
+        <button class="link" id="library">Use photos from the library</button>
+      </div>
+      <div class="controls" id="controls" hidden>
+        <button id="skip">Can't get there</button>
+        <button id="shoot" aria-label="Take photo" disabled></button>
+        <button id="remove" disabled>Remove last</button>
+      </div>
+      <input type="file" id="files" accept="image/*" multiple hidden />
+    </div>
+  </body>
+</html>

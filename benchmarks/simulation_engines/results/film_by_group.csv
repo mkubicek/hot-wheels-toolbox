@@ -1,0 +1,5 @@
+car,track,launches,mean_speed_m_s,model_past_percent,film_past,film_past_percent
+C1,A,20,0.767,0,0,0
+C2,A,22,0.868,16,0,0
+C1,B,23,0.906,20,5,22
+C2,B,24,0.996,96,24,100

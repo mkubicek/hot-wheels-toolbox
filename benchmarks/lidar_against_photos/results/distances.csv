@@ -1,0 +1,17 @@
+from,to,part,median_mm,p75_mm,p90_mm,within_2_mm_percent,best_size_factor_low,best_size_factor_high,can_be_repeated
+LiDAR close-up A,photo mesh A,all of the scan,3.92,7.35,12.50,27.7,0.925,0.979,yes
+photo mesh A,LiDAR close-up A,inside the box of the scan,6.27,13.16,26.57,18.1,,,yes
+LiDAR close-up B,photo mesh B,all of the scan,4.01,7.68,12.14,27.3,0.951,0.994,yes
+photo mesh B,LiDAR close-up B,inside the box of the scan,5.86,11.00,21.15,19.7,,,yes
+photo mesh B,photo mesh A,all,1.22,2.47,4.68,68.2,1.003,1.003,yes
+photo mesh A,photo mesh B,all,1.25,2.55,4.73,67.1,,,yes
+whole-toy scan A,photo mesh A,all of the scan,1.83,3.47,5.83,53.4,0.989,0.991,no
+photo mesh A,whole-toy scan A,all,2.28,4.62,7.99,45.3,,,no
+whole-toy scan B,photo mesh B,all of the scan,2.45,4.64,7.78,42.2,0.979,0.981,no
+photo mesh B,whole-toy scan B,all,3.36,7.07,16.51,33.4,,,no
+LiDAR close-up A,whole-toy scan A,all of the close-up,4.59,8.27,13.04,24.2,0.949,0.949,no
+whole-toy scan A,LiDAR close-up A,inside the box of the close-up,6.23,12.46,25.62,18.6,,,no
+LiDAR close-up B,whole-toy scan B,all of the close-up,4.57,8.69,14.08,25.5,0.975,0.975,no
+whole-toy scan B,LiDAR close-up B,inside the box of the close-up,5.46,10.35,21.17,21.3,,,no
+whole-toy scan B,whole-toy scan A,all,2.11,4.39,8.17,48.0,0.992,0.992,no
+whole-toy scan A,whole-toy scan B,all,2.42,5.61,14.59,43.8,,,no

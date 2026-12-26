@@ -1,0 +1,90 @@
+launch,clip,number_in_clip,track,cells,car,score,meaning,stayed_on_lower_road,got_round_lower_bend,seconds_after_first_launch,speed_after_rollers_m_s,speed_loop_top_m_s,speed_before_upper_bend_m_s,speed_end_of_upper_bend_m_s,speed_edge_jump_3_m_s,time_rollers_to_jump_3_ms,scatter_pictures
+1-01,1,1,A,D,C1,M,missed the landing of jump 3,no,no,0.0,4.194,3.078,2.591,0.926,0.815,892,0.19
+1-02,1,2,A,D,C1,M,missed the landing of jump 3,no,no,5.6,3.995,2.853,2.404,0.853,0.750,962,0.26
+1-03,1,3,A,D,C1,M,missed the landing of jump 3,no,no,10.1,4.082,2.928,2.454,0.872,0.767,940,0.24
+1-04,1,4,A,D,C1,M,missed the landing of jump 3,no,no,14.4,4.237,3.157,2.663,0.940,0.825,873,0.14
+1-05,1,5,A,D,C1,M,missed the landing of jump 3,no,no,18.5,4.183,3.088,2.575,0.915,0.806,897,0.19
+1-06,1,6,A,D,C1,M,missed the landing of jump 3,no,no,24.3,4.215,3.104,2.590,0.910,0.800,895,0.17
+1-07,1,7,A,D,C1,M,missed the landing of jump 3,no,no,33.5,4.026,2.931,2.480,0.890,0.783,931,0.17
+1-08,1,8,A,D,C1,M,missed the landing of jump 3,no,no,41.2,4.173,3.056,2.567,0.915,0.805,900,0.19
+1-09,1,9,A,D,C1,M,missed the landing of jump 3,no,no,47.5,4.277,3.224,2.683,0.939,0.824,866,0.21
+1-10,1,10,A,D,C1,M,missed the landing of jump 3,no,no,53.1,4.145,3.092,2.581,0.899,0.790,902,0.20
+1-11,1,11,A,D,C2,M,missed the landing of jump 3,no,no,64.7,4.078,2.969,2.585,0.959,0.847,891,0.26
+1-12,1,12,A,D,C2,B,stalled on the lower road,yes,no,70.3,4.096,3.021,2.671,0.987,0.868,867,0.19
+1-13,1,13,A,D,C2,B,stalled on the lower road,yes,no,76.2,4.150,3.110,2.729,1.013,0.893,847,0.17
+1-14,1,14,A,D,C2,B,stalled on the lower road,yes,no,81.0,4.102,3.060,2.691,0.989,0.870,862,0.17
+1-15,1,15,A,D,C2,B,stalled on the lower road,yes,no,86.6,4.021,3.004,2.660,0.987,0.868,871,0.19
+1-16,1,16,A,D,C2,B,stalled on the lower road,yes,no,90.9,4.112,3.084,2.725,1.016,0.895,849,0.14
+1-17,1,17,A,D,C2,M,missed the landing of jump 3,no,no,95.8,3.989,2.933,2.575,0.937,0.824,903,0.20
+1-18,1,18,A,D,C2,B,stalled on the lower road,yes,no,102.4,4.035,2.971,2.604,0.949,0.835,893,0.21
+1-19,1,19,A,D,C2,M,missed the landing of jump 3,no,no,108.0,4.201,3.063,2.483,0.866,0.763,929,0.37
+1-20,1,20,A,D,C2,B,stalled on the lower road,yes,no,115.7,4.208,3.140,2.720,0.986,0.866,853,0.11
+1-21,1,21,A,D,C2,M,missed the landing of jump 3,no,no,120.2,3.859,2.833,2.493,0.908,0.798,933,0.22
+2-01,2,1,A,E,C1,M,missed the landing of jump 3,no,no,0.0,4.401,3.304,2.751,0.941,0.825,852,0.29
+2-02,2,2,A,E,C1,M,missed the landing of jump 3,no,no,4.4,4.434,3.301,2.729,0.937,0.822,855,0.23
+2-03,2,3,A,E,C1,M,missed the landing of jump 3,no,no,8.7,4.388,3.256,2.700,0.937,0.822,861,0.21
+2-04,2,4,A,E,C1,M,missed the landing of jump 3,no,no,17.1,4.460,3.386,2.818,0.967,0.849,831,0.28
+2-05,2,5,A,E,C1,M,missed the landing of jump 3,no,no,21.4,4.421,3.365,2.864,0.998,0.876,819,0.29
+2-06,2,6,A,E,C1,M,missed the landing of jump 3,no,no,25.4,4.508,3.382,2.834,0.977,0.857,826,0.24
+2-07,2,7,A,E,C1,M,missed the landing of jump 3,no,no,29.8,4.311,3.175,2.638,0.903,0.791,885,0.18
+2-08,2,8,A,E,C1,M,missed the landing of jump 3,no,no,37.2,4.403,3.298,2.733,0.934,0.818,856,0.23
+2-09,2,9,A,E,C1,M,missed the landing of jump 3,no,no,43.1,4.450,3.355,2.800,0.952,0.834,839,0.25
+2-10,2,10,A,E,C1,M,missed the landing of jump 3,no,no,49.1,4.361,3.220,2.663,0.911,0.799,877,0.21
+2-11,2,11,A,E,C2,B,stalled on the lower road,yes,no,63.1,4.355,3.307,2.893,1.026,0.899,811,0.30
+2-12,2,12,A,E,C2,B,stalled on the lower road,yes,no,67.8,4.387,3.348,2.911,1.042,0.915,803,0.26
+2-13,2,13,A,E,C2,B,stalled on the lower road,yes,no,72.5,4.327,3.352,2.872,1.024,0.900,813,0.16
+2-14,2,14,A,E,C2,B,stalled on the lower road,yes,no,76.7,4.277,3.290,2.854,1.007,0.883,822,0.24
+2-15,2,15,A,E,C2,B,stalled on the lower road,yes,no,80.7,4.363,3.327,2.851,1.006,0.882,820,0.17
+2-16,2,16,A,E,C2,B,stalled on the lower road,yes,no,84.7,4.346,3.312,2.877,1.029,0.904,813,0.16
+2-17,2,17,A,E,C2,B,stalled on the lower road,yes,no,88.8,4.382,3.325,2.830,1.007,0.884,822,0.17
+2-18,2,18,A,E,C2,B,stalled on the lower road,yes,no,93.8,4.299,3.309,2.862,1.040,0.915,812,0.24
+2-19,2,19,A,E,C2,B,stalled on the lower road,yes,no,97.9,4.505,3.403,2.906,1.036,0.909,800,0.17
+2-20,2,20,A,E,C2,B,stalled on the lower road,yes,no,102.1,4.345,3.324,2.845,0.997,0.873,824,0.20
+2-21,2,21,A,E,C2,B,stalled on the lower road,yes,no,106.5,4.222,3.149,2.730,0.978,0.858,853,0.10
+3-01,3,1,B,D,C1,M,missed the landing of jump 3,no,no,0.0,4.007,2.905,2.365,0.977,0.873,908,0.24
+3-02,3,2,B,D,C1,B,stalled on the lower road,yes,no,4.1,4.145,3.063,2.491,1.010,0.901,868,0.20
+3-03,3,3,B,D,C1,B,stalled on the lower road,yes,no,8.3,4.120,3.043,2.512,1.029,0.917,861,0.19
+3-04,3,4,B,D,C1,M,missed the landing of jump 3,no,no,12.5,4.080,2.975,2.422,0.992,0.886,889,0.23
+3-05,3,5,B,D,C1,M,missed the landing of jump 3,no,no,16.5,4.083,2.966,2.407,0.987,0.882,893,0.21
+3-06,3,6,B,D,C1,B,stalled on the lower road,yes,no,22.0,3.967,2.819,2.393,0.996,0.886,902,0.47
+3-07,3,7,B,D,C1,B,stalled on the lower road,yes,no,27.4,4.175,3.085,2.521,1.012,0.901,862,0.19
+3-08,3,8,B,D,C1,B,stalled on the lower road,yes,no,32.9,4.296,3.199,2.611,1.063,0.949,828,0.13
+3-09,3,9,B,D,C1,B,stalled on the lower road,yes,no,37.3,4.194,3.061,2.513,1.023,0.913,861,0.21
+3-10,3,10,B,D,C1,M,missed the landing of jump 3,no,no,41.8,4.112,2.979,2.397,0.954,0.849,903,0.21
+3-11,3,11,B,D,C1,M,missed the landing of jump 3,no,no,46.1,4.030,2.935,2.401,0.976,0.870,900,0.22
+3-12,3,12,B,D,C2,R,full lap,yes,yes,58.4,4.044,3.009,2.577,1.110,0.993,836,0.16
+3-13,3,13,B,D,C2,R,full lap,yes,yes,61.6,3.975,2.914,2.485,1.055,0.943,870,0.24
+3-14,3,14,B,D,C2,X,fell off at the exit of the lower bend,yes,yes,65.0,4.112,3.041,2.529,1.058,0.947,852,0.20
+3-15,3,15,B,D,C2,R,full lap,yes,yes,71.7,4.071,3.006,2.539,1.084,0.970,847,0.18
+3-16,3,16,B,D,C2,Y,stopped at the roller entrance,yes,yes,75.0,4.163,3.113,2.646,1.124,1.004,816,0.15
+3-17,3,17,B,D,C2,R,full lap,yes,yes,79.2,4.271,3.183,2.690,1.128,1.008,805,0.16
+3-18,3,18,B,D,C2,R,full lap,yes,yes,82.2,4.143,3.067,2.598,1.105,0.988,829,0.17
+3-19,3,19,B,D,C2,Y,stopped at the roller entrance,yes,yes,85.6,3.968,2.917,2.459,1.037,0.927,877,0.20
+3-20,3,20,B,D,C2,R,full lap,yes,yes,90.9,4.174,3.063,2.560,1.051,0.937,847,0.16
+3-21,3,21,B,D,C2,R,full lap,yes,yes,95.4,4.016,2.964,2.513,1.054,0.942,862,0.17
+3-22,3,22,B,D,C2,-,"not scored, motor already off",yes,yes,99.3,4.125,3.032,2.538,1.063,0.950,850,0.21
+4-01,4,1,B,E,C1,R,full lap,yes,yes,0.0,4.666,3.507,2.821,1.132,1.009,768,0.18
+4-02,4,2,B,E,C1,B,stalled on the lower road,yes,no,3.6,4.431,3.276,2.621,1.053,0.940,823,0.14
+4-03,4,3,B,E,C1,R,full lap,yes,yes,8.1,4.543,3.468,2.818,1.123,1.000,774,0.24
+4-04,4,4,B,E,C1,B,stalled on the lower road,yes,no,11.5,4.587,3.460,2.765,1.067,0.948,792,0.22
+4-05,4,5,B,E,C1,B,stalled on the lower road,yes,no,15.8,4.535,3.433,2.756,1.077,0.958,793,0.26
+4-06,4,6,B,E,C1,B,stalled on the lower road,yes,no,20.4,4.395,3.240,2.582,1.028,0.916,837,0.20
+4-07,4,7,B,E,C1,B,stalled on the lower road,yes,no,24.8,4.524,3.422,2.750,1.084,0.964,792,0.25
+4-08,4,8,B,E,C1,X,fell off at the exit of the lower bend,yes,yes,29.2,4.516,3.403,2.761,1.097,0.977,789,0.21
+4-09,4,9,B,E,C1,B,stalled on the lower road,yes,no,35.5,4.535,3.428,2.796,1.096,0.974,784,0.15
+4-10,4,10,B,E,C1,B,stalled on the lower road,yes,no,39.9,4.591,3.444,2.744,1.062,0.944,796,0.26
+4-11,4,11,B,E,C1,X,fell off at the exit of the lower bend,yes,yes,44.2,4.486,3.362,2.769,1.106,0.985,789,0.16
+4-12,4,12,B,E,C1,Y,stopped at the roller entrance,yes,yes,51.8,4.437,3.278,2.643,1.071,0.956,816,0.16
+4-13,4,13,B,E,C2,R,full lap,yes,yes,66.7,4.351,3.346,2.840,1.162,1.036,772,0.21
+4-14,4,14,B,E,C2,R,full lap,yes,yes,69.8,4.323,3.207,2.694,1.124,1.003,803,0.09
+4-15,4,15,B,E,C2,R,full lap,yes,yes,73.1,4.534,3.444,2.877,1.201,1.072,752,0.13
+4-16,4,16,B,E,C2,R,full lap,yes,yes,76.1,4.593,3.456,2.868,1.198,1.070,752,0.14
+4-17,4,17,B,E,C2,R,full lap,yes,yes,79.1,4.315,3.295,2.798,1.134,1.010,786,0.18
+4-18,4,18,B,E,C2,R,full lap,yes,yes,82.7,4.284,3.221,2.716,1.135,1.013,798,0.10
+4-19,4,19,B,E,C2,Y,stopped at the roller entrance,yes,yes,85.9,4.462,3.387,2.832,1.171,1.045,766,0.15
+4-20,4,20,B,E,C2,R,full lap,yes,yes,90.4,4.574,3.492,2.954,1.215,1.082,739,0.16
+4-21,4,21,B,E,C2,R,full lap,yes,yes,93.3,4.570,3.458,2.910,1.187,1.058,751,0.15
+4-22,4,22,B,E,C2,R,full lap,yes,yes,96.3,4.362,3.324,2.814,1.149,1.026,779,0.18
+4-23,4,23,B,E,C2,R,full lap,yes,yes,99.6,4.491,3.415,2.864,1.167,1.041,763,0.21
+4-24,4,24,B,E,C2,R,full lap,yes,yes,102.8,4.424,3.332,2.762,1.142,1.019,783,0.14
+4-25,4,25,B,E,C2,-,"not scored, motor already off",yes,yes,105.9,4.373,3.357,2.840,1.168,1.041,770,0.15

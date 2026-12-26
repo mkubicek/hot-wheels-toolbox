@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<!--
+  Ghost replay of the Hot Wheels toolbox. Everything is inside this file, it needs no internet.
+  Built by code/replay/build_page.py. The program at the end contains work of others. Their licences, MIT and Apache 2.0,
+  stand in front of it.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Ghost replay: track A against track B</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #eef0f2;
+        color: #191919;
+        font: 14px/1.4 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* the 3D picture fills the window */
+      #c {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+        cursor: grab;
+      }
+      #c:active {
+        cursor: grabbing;
+      }
+
+      /* upper left: title and caption */
+      #title {
+        position: fixed;
+        left: 22px;
+        top: 18px;
+        max-width: min(470px, calc(100vw - 280px));
+        pointer-events: none;
+        background: #ffffffd9;
+        border-radius: 10px;
+        padding: 12px 16px 13px;
+      }
+      h1 {
+        font-size: 24px;
+        line-height: 1.15;
+        margin: 0 0 5px;
+        letter-spacing: -0.01em;
+      }
+      #title p {
+        margin: 0;
+        color: #3a3d42;
+        min-height: 2.9em;
+        font-size: 15px;
+      }
+
+      /* upper right: speeds at this moment */
+      #now {
+        position: fixed;
+        right: 22px;
+        top: 18px;
+        background: #ffffffd9;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-variant-numeric: tabular-nums;
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 3px 14px;
+        min-width: 216px;
+      }
+      #now b {
+        font-weight: 600;
+      }
+      #now span:nth-child(even) {
+        text-align: right;
+      }
+      #now .u {
+        color: #6a6d72;
+      }
+      .dot {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 7px;
+        vertical-align: -1px;
+      }
+      .dA {
+        background: #c9531a;
+      }
+      .dB {
+        background: #2370cd55;
+        box-shadow: inset 0 0 0 2px #2370cd;
+      }
+
+      /* the labels A and B that follow the cars */
+      .tag {
+        position: fixed;
+        left: 0;
+        top: 0;
+        font-weight: 600;
+        font-size: 13px;
+        line-height: 20px;
+        min-width: 22px;
+        text-align: center;
+        border-radius: 11px;
+        padding: 0 6px;
+        background: #fff;
+        pointer-events: none;
+        will-change: transform;
+        transition: opacity 0.15s;
+      }
+      html.film .tag {
+        transition: none;
+        font-size: 20px; /* films are often watched on a phone */
+        min-width: 32px;
+        line-height: 32px;
+        border-radius: 16px;
+      }
+      #tA {
+        box-shadow: 0 0 0 2px #c9531a;
+      }
+      #tB {
+        box-shadow: 0 0 0 2px #2370cd;
+      }
+
+      /* below: buttons, colour scale, chart */
+      #dock {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #fff;
+        padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      #bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        align-items: center;
+        margin-bottom: 4px;
+      }
+      button {
+        font: inherit;
+        color: #191919;
+        background: #0000000d;
+        border: 0;
+        border-radius: 7px;
+        padding: 6px 11px;
+        cursor: pointer;
+        min-height: 32px;
+      }
+      button:hover {
+        background: #0000001a;
+      }
+      button:focus-visible {
+        outline: 2px solid #2370cd;
+        outline-offset: 1px;
+      }
+      button[aria-pressed='true'] {
+        background: #191919;
+        color: #fff;
+      }
+      #play {
+        min-width: 68px;
+        font-weight: 600;
+      }
+      .grp {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+      }
+      .grp i {
+        font-style: normal;
+        color: #5b5e63;
+        margin-right: 3px;
+      }
+      #key {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin-left: auto;
+        color: #5b5e63;
+        font-variant-numeric: tabular-nums;
+      }
+      #key s {
+        display: block;
+        width: 120px;
+        height: 11px;
+        border-radius: 2px;
+        /* the same colours as HEAT_COLOURS in app.js */
+        background: linear-gradient(90deg, #fae8f6, #f6caed, #ef9de1, #df6ccf, #bf46b0, #8d2b82, #571a50);
+      }
+      #chart {
+        display: block;
+        width: 100%;
+        height: 176px;
+        touch-action: none;
+        cursor: ew-resize;
+      }
+      .ax {
+        font-size: 11px;
+        fill: #5b5e63;
+      }
+      .b {
+        font-weight: 600;
+        fill: #191919;
+      }
+      .sec {
+        font-size: 11.5px;
+        fill: #3c3f44;
+      }
+
+      /* shown until the 3D model is ready */
+      #load {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: #eef0f2;
+        color: #4a4d52;
+      }
+
+      /* phones */
+      @media (max-width: 620px) {
+        #title {
+          left: 14px;
+          top: 12px;
+          right: 14px;
+          max-width: none;
+          padding: 9px 12px;
+        }
+        h1 {
+          font-size: 18px;
+        }
+        #title p {
+          font-size: 12.5px;
+        }
+        #now {
+          top: auto;
+          bottom: calc(var(--dock, 300px) + 8px);
+          right: 10px;
+          font-size: 12.5px;
+          padding: 7px 10px;
+          min-width: 0;
+        }
+        #chart {
+          height: 140px;
+        }
+        #key {
+          margin-left: 0;
+        }
+        #key s {
+          width: 90px;
+        }
+        .grp i {
+          display: none;
+        }
+        #dock {
+          padding: 8px 8px calc(6px + env(safe-area-inset-bottom));
+        }
+        button {
+          padding: 6px 9px;
+        }
+      }
+
+      /* phones held sideways */
+      @media (max-height: 480px) {
+        #title,
+        #now {
+          top: 8px;
+          padding: 6px 10px;
+          font-size: 12px;
+        }
+        h1 {
+          font-size: 15px;
+          margin: 0;
+        }
+        #title p {
+          font-size: 12px;
+          min-height: 0;
+        }
+        .grp i,
+        #key {
+          display: none;
+        }
+        #bar {
+          gap: 4px 10px;
+        }
+        button {
+          min-height: 28px;
+          padding: 3px 8px;
+        }
+        #chart {
+          height: 120px;
+        }
+        .ax {
+          font-size: 9px;
+        }
+      }
+      @media (max-height: 480px) and (max-width: 620px) {
+        #title {
+          right: auto;
+        }
+        #title p {
+          display: none;
+        }
+        #now {
+          bottom: auto;
+        }
+      }
+
+      /* Only for films. A program that adds the class "film" to <html> gets the page without buttons and without the
+         3D picture, on a transparent background, and can put its own picture behind it. */
+      #slow {
+        display: none;
+      }
+      .film #bar button,
+      .film .grp {
+        display: none;
+      }
+      .film #slow {
+        display: block;
+        font-size: 15px;
+      }
+      .film #c {
+        visibility: hidden;
+      }
+      .film,
+      .film body {
+        background: transparent;
+      }
+      .film #dock {
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="c" aria-label="3D view of the toy track with both cars"></canvas>
+
+    <div id="title">
+      <h1>Ghost replay: track A against track B</h1>
+      <!-- the first caption; the later ones are in app.js -->
+      <p>Solid car: track A. See-through car: track B. Typical runs of car C2 from 46 filmed launches. The darker the road, the more speed is lost there.</p>
+    </div>
+
+    <div id="now">
+      <span class="u">Speed, m/s</span><span class="u" id="clock"></span>
+      <span><span class="dot dA"></span>Track A</span><b id="vA" style="text-align: right"></b>
+      <span><span class="dot dB"></span>Track B</span><b id="vB" style="text-align: right"></b>
+      <span>B is</span><b id="gap" style="text-align: right"></b>
+    </div>
+
+    <div class="tag" id="tB">B</div>
+    <div class="tag" id="tA">A</div>
+
+    <div id="dock">
+      <div id="bar">
+        <b id="slow"></b>
+        <button id="play">Pause</button>
+        <div class="grp">
+          <i>Slow motion</i>
+          <button data-s="6">6×</button>
+          <button data-s="12">12×</button>
+          <button data-s="30">30×</button>
+        </div>
+        <div class="grp">
+          <i>View</i>
+          <button data-m="follow">Follow</button>
+          <button data-m="whole">Whole track</button>
+          <button data-m="bend">Bend from above</button>
+        </div>
+        <button id="heat" aria-pressed="true">Colours on the road</button>
+        <div id="key">0<s></s>0.6 m/s lost per 10 cm</div>
+      </div>
+      <svg id="chart" role="img" aria-label="Speed along the track for both cars, with the speed lost per 10 cm below"></svg>
+    </div>
+
+    <div id="load">Loading the 3D model…</div>
+
+    <!-- filled in by build_page.py -->
+    <script type="application/json" id="replay">/*MOTION*/</script>
+    <script type="text/plain" id="track">/*MODEL*/</script>
+    <script type="module">
+/*LICENCE*/
+/*PROGRAM*/
+    </script>
+  </body>
+</html>

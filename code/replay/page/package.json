@@ -1,0 +1,7 @@
+{
+  "name": "ghost-replay",
+  "private": true,
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

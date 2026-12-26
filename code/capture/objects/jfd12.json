@@ -1,0 +1,26 @@
+{
+  "name": "track",
+  "model": "../../../models/photo_mesh_A.glb",
+  "millimetres_per_unit": 1000,
+  "move": [-26.95, 20.5, 36.36],
+  "table": 20.5,
+  "colours_from": "../../../models/jfd12_track_and_car.glb",
+  "middle": [-95, 200, -35],
+  "distance": 850,
+  "rounds": [
+    {"name": "Low round", "hint": "Phone just above the table", "height_angle": 6, "views": 20, "shift": 0},
+    {"name": "Middle round", "hint": "Phone at chest height, tilted down", "height_angle": 31, "views": 20, "shift": 0.5},
+    {"name": "High round", "hint": "Phone high up, looking steeply down", "height_angle": 58, "views": 12, "shift": 0}
+  ],
+  "places": [
+    {"name": "Upper blue bend, close", "hint": "About 35 cm away", "at": [-100, 285, -250], "distance": 360, "views": 12},
+    {"name": "Lower blue bend, close", "hint": "About 35 cm away", "at": [-320, 235, -100], "distance": 360, "views": 10}
+  ],
+  "close_ups": {
+    "name": "Jumps, close",
+    "hint": "About 35 cm away",
+    "distance": 320,
+    "at_most": 24,
+    "important": {"at": [-120, 260, -60], "size": [150, 110, 150]}
+  }
+}

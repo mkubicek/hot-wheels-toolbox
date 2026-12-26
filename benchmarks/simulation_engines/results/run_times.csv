@@ -1,0 +1,8 @@
+engine,time_step_ms,jumps,ms_per_jump
+"2D, own engine with springs (JavaScript)",0.04,1281,2.7
+"2D, own engine with impulses (C)",0.01,1281,6.24
+"2D, MuJoCo, friction added in Python",0.004,13,492
+"3D, MuJoCo, our friction in C",0.02,13,60.6
+"3D, MuJoCo, our friction in C",0.01,13,117
+the same with random launch errors,0.02,13,222
+"3D, MuJoCo, its own friction",0.02,13,56.2

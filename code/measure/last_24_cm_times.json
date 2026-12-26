@@ -1,0 +1,16 @@
+{
+  "what": "time from the end of the upper bend to the edge of jump 3, the last 24 cm, for the 58 launches that landed on the lower road and could be tracked",
+  "made_by": "jump3_clips_second/same_road_times.py: moment when the nose passes the edge (jump3_clips/launch_results.py) minus moment at the start of the 24 cm (clips/read_times.py)",
+  "unit": "pictures of 1/120 s",
+  "order": "sorted in every group, not the order of the launches",
+  "groups": [
+    {"track": "A", "car": "C2", "result": "stalled",
+     "pictures": [26.78, 27.12, 27.15, 27.20, 27.25, 27.38, 27.63, 27.63, 27.68, 27.71, 27.97, 27.99, 28.06, 28.29, 28.52, 28.84, 29.25]},
+    {"track": "B", "car": "C1", "result": "stalled",
+     "pictures": [26.12, 26.50, 26.79, 26.84, 26.98, 26.98, 27.04, 27.56, 27.85, 27.91, 27.98, 28.08]},
+    {"track": "B", "car": "C1", "result": "got past",
+     "pictures": [25.36, 25.36, 25.76, 25.88, 26.69]},
+    {"track": "B", "car": "C2", "result": "got past",
+     "pictures": [23.36, 23.44, 23.56, 23.88, 24.27, 24.29, 24.39, 24.42, 24.74, 24.95, 24.96, 24.98, 24.99, 25.00, 25.10, 25.15, 25.38, 25.90, 26.45, 26.52, 26.54, 26.56, 26.56, 26.92]}
+  ]
+}

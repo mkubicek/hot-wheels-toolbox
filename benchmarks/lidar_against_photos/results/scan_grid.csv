@@ -1,0 +1,7 @@
+model,corners_used,best_step_mm,strength,strength_without_order,can_be_repeated
+LiDAR close-up A,7730,5.00,0.440,0.011,yes
+LiDAR close-up B,8609,5.00,0.460,0.011,yes
+photo mesh A,38941,12.79,0.009,0.005,yes
+photo mesh B,39884,14.66,0.011,0.005,yes
+whole-toy scan A,40000,2.14,0.010,0.005,no
+whole-toy scan B,40000,9.55,0.010,0.005,no
